@@ -1,0 +1,65 @@
+{
+  "version": "1.5.0",
+  "product": "SalePalm POS",
+  "channel": "stable",
+  "builtAt": "2026-12-31T00:00:00.000Z",
+  "available": true,
+  "built": true,
+  "published": true,
+  "local": false,
+  "platforms": [
+    "Windows",
+    "Linux"
+  ],
+  "baseUrl": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0",
+  "checksumsUrl": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SHA256SUMS-1.5.0",
+  "notes": null,
+  "notesUrl": null,
+  "artifacts": [
+    {
+      "platform": "Windows",
+      "kind": "Windows installer",
+      "note": "One-click installer with the bundled local server and automatic setup wizard.",
+      "file": "SalePalm-POS-Setup-1.5.0.exe",
+      "arch": "Intel / AMD x64",
+      "bytes": 1475732233,
+      "size": "1.37 GB",
+      "sha256": "b266dd8c847fe1c3c7992f4c3030d178e4bd151bcc2412c3473efc0b35d218e9",
+      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm-POS-Setup-1.5.0.exe"
+    },
+    {
+      "platform": "Windows",
+      "kind": "Windows portable",
+      "note": "Unzip and run SalePalm POS.exe. The setup wizard starts on first launch.",
+      "file": "SalePalm POS-win32-x64-1.5.0.zip",
+      "arch": "Intel / AMD x64",
+      "bytes": 379164483,
+      "size": "361.6 MB",
+      "sha256": "4242f4459221fa183c80d90ed09497fd3d9bb5fc4b320dc6a7d3f243fc88ff4f",
+      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm%20POS-win32-x64-1.5.0.zip"
+    },
+    {
+      "platform": "Linux",
+      "kind": "Linux installer",
+      "note": "Run the installer to set up SalePalm POS and its local server on Linux.",
+      "file": "SalePalm-POS-Setup-1.5.0.run",
+      "arch": "Intel / AMD x64",
+      "bytes": 1003787899,
+      "size": "957.3 MB",
+      "sha256": "0985507025dc2dae48a4ff0ef2e2127a0125ce85f6b15980edbcb5c33b13bc43",
+      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm-POS-Setup-1.5.0.run"
+    },
+    {
+      "platform": "Linux",
+      "kind": "Debian / Ubuntu package",
+      "note": "Install with your software centre or sudo apt. Open SalePalm Setup from the menu to run the wizard.",
+      "file": "SalePalm-POS-1.5.0-all-amd64.deb",
+      "arch": "Intel / AMD x64",
+      "bytes": 917671572,
+      "size": "875.2 MB",
+      "sha256": "3b82ca9f5617b96a11844a6c72ae396967decd1d54a4db5c874aed70db3479c5",
+      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm-POS-1.5.0-all-amd64.deb"
+    }
+  ],
+  "extras": []
+}
