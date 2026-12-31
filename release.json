@@ -31,12 +31,12 @@
       "platform": "Windows",
       "kind": "Windows portable",
       "note": "Unzip and run SalePalm POS.exe. The setup wizard starts on first launch.",
-      "file": "SalePalm POS-win32-x64-1.5.0.zip",
+      "file": "SalePalm.POS-win32-x64-1.5.0.zip",
       "arch": "Intel / AMD x64",
       "bytes": 379164483,
       "size": "361.6 MB",
       "sha256": "4242f4459221fa183c80d90ed09497fd3d9bb5fc4b320dc6a7d3f243fc88ff4f",
-      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm%20POS-win32-x64-1.5.0.zip"
+      "url": "https://github.com/lane-focus/salepalm-downloads/releases/download/v1.5.0/SalePalm.POS-win32-x64-1.5.0.zip"
     },
     {
       "platform": "Linux",
